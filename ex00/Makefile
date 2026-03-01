@@ -1,5 +1,5 @@
-CXX = c++ 
-CXXFLAGS = -Wall -Wextra -Werror -std=C++89
+CXX = c++
+CXXFLAGS = -Wall -Wextra -Werror -std=c++98
 NAME = Bureaucrat
 SRCS = main.cpp Bureaucrat.cpp
 OBJS = $(SRCS:.cpp=.o)

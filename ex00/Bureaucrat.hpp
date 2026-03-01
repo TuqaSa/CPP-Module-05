@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Bureaucrat.hpp                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tsaeed <tsaeed@student.42.fr>              +#+  +:+       +#+        */
+/*   By: tsaeed < tsaeed@student.42amman.com >      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/16 14:35:47 by tsaeed            #+#    #+#             */
-/*   Updated: 2026/02/16 14:45:01 by tsaeed           ###   ########.fr       */
+/*   Updated: 2026/02/19 22:01:41 by tsaeed           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 #include <iostream>
 #include <stdexcept>
 
-class : Bureaucrat
+class Bureaucrat
 {
 private:
     const std::string name;
@@ -46,5 +46,7 @@ public:
         virtual const char *what() const throw();
     };
 };
+
+std::ostream &operator<<(std::ostream &os, const Bureaucrat &bureaucrat);
 
 #endif

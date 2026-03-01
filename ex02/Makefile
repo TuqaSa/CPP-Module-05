@@ -1,7 +1,7 @@
-CXX = c++ 
-CXXFLAGS = -Wall -Wextra -Werror -std=C++89
-NAME = 
-SRCS = main.cpp
+CXX = c++
+CXXFLAGS = -Wall -Wextra -Werror -std=c++98
+NAME = AForm
+SRCS = main.cpp Bureaucrat.cpp AForm.cpp ShrubberyCreationForm.cpp RobotomyRequestForm.cpp PresidentialPardonForm.cpp
 OBJS = $(SRCS:.cpp=.o)
 all: $(NAME)
 $(NAME): $(OBJS)
